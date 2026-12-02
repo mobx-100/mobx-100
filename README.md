@@ -71,24 +71,15 @@ My current focus is backend engineering and developing a strong foundation in co
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 
 </div>
-
 ## 📊 GitHub Analytics
 
 <div align="center">
 
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=mobx-100&show_icons=true&theme=github_dark&hide_border=true&count_private=true"/>
 
-<img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=mobx-100&theme=github-dark-blue&hide_border=true"/>
+<img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=mobx-100&theme=github-dark&hide_border=true"/>
 
-<img width="60%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mobx-100&layout=compact&theme=github_dark&hide_border=true"/>
-
-</div>
-
-## 📈 Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=mobx-100&theme=github-compact&hide_border=true" width="100%"/>
+<img width="60%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mobx-100&layout=compact&theme=github_dark&hide_border=true&langs_count=6"/>
 
 </div>
 
