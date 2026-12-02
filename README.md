@@ -4,7 +4,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,100:243B55&height=200&section=header&text=Gaurav%20Gupta&fontSize=65&fontColor=ffffff&animation=fadeIn&fontAlignY=38" width="100%"/>
 
-### Backend Developer | Systems Programming 
+### Backend Developer 
 
 *Building things, understanding how they work, and learning by breaking them.*
 
@@ -61,14 +61,14 @@ My current focus is backend engineering and developing a strong foundation in co
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![Node](https://img.shields.io/badge/Node-316192?style=for-the-badge&logo=Node&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 
 **Tools & Platforms**
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Postman](https://img.shields.io/badge/Postman-FCC624?style=for-the-badge&logo=Postman&logoColor=Orange)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 
 </div>
 
@@ -88,11 +88,9 @@ My current focus is backend engineering and developing a strong foundation in co
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=mobx-100theme=github-compact&hide_border=true" width="100%"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=mobx-100&theme=github-compact&hide_border=true" width="100%"/>
 
 </div>
-
-<div align="center">
 
 ### 🤝 Let's Connect
 I'm always open to collaborating on interesting engineering projects, exploring new technologies, and contributing to open source.
