@@ -8,9 +8,10 @@
 
 *Building things, understanding how they work, and learning by breaking them.*
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)](https://github.com/YOUR_USERNAME)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin)](YOUR_LINKEDIN_URL)
-[![Portfolio](https://img.shields.io/badge/Portfolio-00D9FF?style=for-the-badge&logo=vercel&logoColor=white)](YOUR_PORTFOLIO_URL)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)](https://github.com/mobx-100)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/gaurav-gupta-sde/)
+[![Codeforces](https://img.shields.io/badge/Codeforces-181717?style=for-the-badge&logo=Codeforces)](https://codeforces.com/profile/cold.catalyst)
+[![GMail](https://img.shields.io/badge/gmail-0A66C2?style=for-the-badge&logo=gmail)](gauravgupta73sd@gmail.com)
 
 </div>
 
