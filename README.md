@@ -1,8 +1,12 @@
-# 👋 Hi, I'm Gaurav Gupta
-
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,100:243B55&height=200&section=header&text=Gaurav%20Gupta&fontSize=65&fontColor=ffffff&animation=fadeIn&fontAlignY=38" width="100%"/>
+
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=23&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Backend+Developer+in+Progress;Building+Systems+%26+Exploring+Technology;C%2B%2B+%7C+Python+%7C+JavaScript;Turning+Ideas+Into+Working+Software" />
+
+</div>
 
 ### Backend Developer 
 
